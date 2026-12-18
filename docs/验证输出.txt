@@ -1,0 +1,474 @@
+=== battle_check ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS walk forward
+PASS jump
+PASS crouch eye
+PASS west collision boundary
+PASS yaw and pitch
+PASS sprint
+PASS rifle chest and ammo
+PASS interrupt reload conserves ammo
+PASS pistol headshot counts once
+PASS reload exactly one
+PASS held trigger drains magazine and starts reload
+PASS reserve transfer
+PASS patrol with vision blocked
+PASS bus stops bullets
+PASS hearing behind cover
+PASS barrier stops player bash
+PASS barrier stops infected swipe
+PASS melee without ammo
+PASS single knockback impulse
+PASS melee finish
+PASS leg damage scaled
+PASS articulated arm damage scaled
+PASS pistol is semi-automatic
+PASS aim narrows FOV
+PASS recoil and bloom
+PASS recoil and bloom recover
+PASS partial reserve, no invented rounds
+PASS empty stock remains bounded
+PASS gun butt works when dry
+PASS dead target cannot award duplicate kill
+PASS all 960 spawn choices outside safety radius
+idle seconds=21.4666666666667 remaining hp=0
+PASS death ends play
+PASS route 0
+PASS pursuit 0 at (0.064482, 0.000837, 12.03449)
+PASS route 1
+PASS pursuit 1 at (-0.237686, 0.000837, 12.05765)
+PASS route 2
+PASS pursuit 2 at (0.743305, 0.000837, 12.26588)
+PASS route 3
+PASS pursuit 3 at (-0.244295, 0.00084, 12.03005)
+PASS route 4
+PASS pursuit 4 at (0.768213, 0.000837, 12.27687)
+PASS route 5
+PASS pursuit 5 at (-1.279396, 0.00084, 13.22979)
+PASS route 6
+PASS pursuit 6 at (1.279204, 0.00084, 13.28569)
+PASS route 7
+PASS pursuit 7 at (-0.788079, 0.00084, 14.30301)
+PASS route 8
+PASS pursuit 8 at (0.907963, 0.00084, 14.19535)
+run seed=42 seconds=41.2333333333323 hp=100 kills=18 shots=30 accuracy=100 heads=18
+PASS three waves using aim, fire, switch, reload
+run seed=307 seconds=44.9833333333321 hp=100 kills=18 shots=31 accuracy=97 heads=18
+PASS three waves using aim, fire, switch, reload
+run seed=75 seconds=47.6499999999986 hp=100 kills=18 shots=31 accuracy=97 heads=18
+PASS three waves using aim, fire, switch, reload
+BATTLE_CHECK complete failures=0
+
+=== navigation_check ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+target=(0.15, 0.04, 13.3) reached=9 seconds=17.25
+target=(-17.6, 0.04, -21.58) reached=9 seconds=23.92
+target=(17.58, 0.04, -21.6) reached=9 seconds=23.3
+target=(17.55, 0.04, 21.53) reached=9 seconds=23.5
+target=(-17.54, 0.04, 21.58) reached=9 seconds=24.8
+target=(0.0, 0.04, -21.099) reached=9 seconds=21.23
+target=(0.0, 0.04, 21.099) reached=9 seconds=20.63
+target=(-7.4, 0.04, -9.3) reached=9 seconds=16.28
+target=(-10.49, 0.04, 8.09) reached=9 seconds=17.65
+target=(-8.695, 0.04, 3.593) reached=9 seconds=15.4
+target=(-12.5, 0.04, 4.0) reached=9 seconds=17.48
+target=(-3.4, 0.04, 7.18) reached=9 seconds=14.98
+target=(-3.6, 0.04, 8.82) reached=9 seconds=16.47
+target=(-5.87, 0.04, 8.02) reached=9 seconds=16.03
+target=(5.02, 0.04, 4.28) reached=9 seconds=14.52
+target=(4.25, 0.04, 2.631) reached=9 seconds=12.23
+target=(3.56, 0.04, -10.28) reached=9 seconds=15.57
+target=(5.2, 0.04, -14.03) reached=9 seconds=18.25
+target=(-5.872, 0.04, -3.1) reached=9 seconds=14.08
+target=(9.686, 0.04, 3.81) reached=9 seconds=14.18
+target=(13.39, 0.04, 4.5) reached=9 seconds=17.37
+target=(11.451, 0.04, 8.281) reached=9 seconds=17.08
+target=(-13.97, 0.04, 15.39) reached=9 seconds=21.55
+target=(-13.94, 0.04, -11.7) reached=9 seconds=19.47
+target=(-12.1, 0.04, -1.2) reached=9 seconds=15.87
+target=(12.5, 0.04, -5.49) reached=9 seconds=16.95
+target=(10.451, 0.04, -16.845) reached=9 seconds=20.42
+target=(5.87, 0.04, 14.15) reached=9 seconds=18.17
+target=(-5.7, 0.04, 18.811) reached=9 seconds=21.07
+target=(0.0, 0.04, 0.0) reached=9 seconds=11.35
+NAVIGATION_CHECK total=270 max_seconds=24.8 failures=0
+
+=== flow_check ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS title without live battle
+PASS navigation and sensitivity
+PASS keyboard launches combat
+PASS accumulated mouse motion preserves yaw and pitch
+PASS mapped W movement
+PASS mapped automatic mouse fire
+PASS pause
+PASS pause freezes time, reload and AI
+PASS resume completes reload
+PASS wheel swap
+PASS loss summary
+PASS clean restart
+PASS return to menu
+Mouse test (326.8, 851.5) (0.04, 0.04) window (64, 64) state playing cursor (326.8, 851.4999) shots 0
+PASS click to play never shoots
+PASS focus loss pauses and releases the pointer
+PASS resume after focus loss
+FLOW_CHECK complete failures=0
+
+=== audio_check ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+frames=16384 peak=0.04927268624306 rms=(0.011303, 0.015165)
+frames=8192 peak=0.09061579406261 rms=(0.025775, 0.033405)
+PASS theme output, 25 sources
+frames=8192 peak=0.06908568739891 rms=(0.00371, 0.008465)
+frames=12288 peak=0.39155605435371 rms=(0.095188, 0.041441)
+PASS left infected cue
+frames=4096 peak=0.27622732520103 rms=(0.032164, 0.014003)
+frames=12288 peak=0.39094471931458 rms=(0.041109, 0.094424)
+PASS right infected cue
+frames=20480 peak=0.60985833406448 rms=(0.199807, 0.215758)
+PASS burst heard without clipping
+frames=12288 peak=0.32097300887108 rms=(0.027255, 0.027284)
+frames=4096 peak=0.0 rms=(0.0, 0.0)
+PASS combat voices pause
+frames=8192 peak=0.0 rms=(0.0, 0.0)
+frames=4096 peak=0.0 rms=(0.0, 0.0)
+PASS voices cleared on return
+AUDIO_CHECK complete failures=0
+
+=== flow-24 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS title without live battle
+PASS navigation and sensitivity
+PASS keyboard launches combat
+PASS accumulated mouse motion preserves yaw and pitch
+PASS mapped W movement
+PASS mapped automatic mouse fire
+PASS pause
+PASS pause freezes time, reload and AI
+PASS resume completes reload
+PASS wheel swap
+PASS loss summary
+PASS clean restart
+PASS return to menu
+Mouse test (326.8, 851.5) (0.04, 0.04) window (64, 64) state playing cursor (326.8, 851.4999) shots 0
+PASS click to play never shoots
+PASS focus loss pauses and releases the pointer
+PASS resume after focus loss
+FLOW_CHECK complete failures=0
+
+=== cadence-24 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Engine=4.8-stable (official) features=editor device= resolution=(64, 64)
+PASS ready
+PASS Enter from title
+PASS movement
+PASS pause freezes simulation
+PASS continue
+Combat seconds=38.40 kills=18 heads=15 health=100 rounds=45 accuracy=80% peak actors=6
+PASS victory and summary after 3 waves
+PASS restart from victory
+PASS return to title
+VERIFY_COMPLETE failures=0 elapsed=1.87s
+
+=== flow-30 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS title without live battle
+PASS navigation and sensitivity
+PASS keyboard launches combat
+PASS accumulated mouse motion preserves yaw and pitch
+PASS mapped W movement
+PASS mapped automatic mouse fire
+PASS pause
+PASS pause freezes time, reload and AI
+PASS resume completes reload
+PASS wheel swap
+PASS loss summary
+PASS clean restart
+PASS return to menu
+Mouse test (326.8, 851.5) (0.04, 0.04) window (64, 64) state playing cursor (326.8, 851.4999) shots 0
+PASS click to play never shoots
+PASS focus loss pauses and releases the pointer
+PASS resume after focus loss
+FLOW_CHECK complete failures=0
+
+=== cadence-30 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Engine=4.8-stable (official) features=editor device= resolution=(64, 64)
+PASS ready
+PASS Enter from title
+PASS movement
+PASS pause freezes simulation
+PASS continue
+Combat seconds=36.75 kills=18 heads=14 health=100 rounds=48 accuracy=79% peak actors=5
+PASS victory and summary after 3 waves
+PASS restart from victory
+PASS return to title
+VERIFY_COMPLETE failures=0 elapsed=1.79s
+
+=== cadence-60 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Engine=4.8-stable (official) features=editor device= resolution=(64, 64)
+PASS ready
+PASS Enter from title
+PASS movement
+Time 7.90 wave=1 slot=R30 ammo=30 kills=0 head=false melee=true hp=100
+Time 8.47 wave=1 slot=R30 ammo=28 kills=1 head=false melee=false hp=100
+Time 9.38 wave=1 slot=R30 ammo=25 kills=2 head=true melee=false hp=100
+Time 10.97 wave=1 slot=R30 ammo=22 kills=3 head=true melee=false hp=100
+Time 11.80 wave=1 slot=R30 ammo=19 kills=4 head=true melee=false hp=100
+Time 21.23 wave=2 slot=K14 ammo=13 kills=5 head=true melee=false hp=100
+Time 24.65 wave=2 slot=K14 ammo=12 kills=6 head=true melee=false hp=100
+Time 26.23 wave=2 slot=K14 ammo=11 kills=7 head=true melee=false hp=100
+Time 27.57 wave=2 slot=K14 ammo=10 kills=8 head=true melee=false hp=100
+Time 28.48 wave=2 slot=K14 ammo=9 kills=9 head=true melee=false hp=100
+Time 29.23 wave=2 slot=K14 ammo=8 kills=10 head=true melee=false hp=100
+Time 39.47 wave=3 slot=R30 ammo=28 kills=11 head=true melee=false hp=84
+Time 40.72 wave=3 slot=R30 ammo=26 kills=12 head=true melee=false hp=68
+Time 42.63 wave=3 slot=R30 ammo=21 kills=13 head=false melee=false hp=68
+Time 44.05 wave=3 slot=R30 ammo=18 kills=14 head=true melee=false hp=68
+Time 45.63 wave=3 slot=R30 ammo=15 kills=15 head=true melee=false hp=68
+Time 46.63 wave=3 slot=R30 ammo=10 kills=16 head=false melee=false hp=68
+Time 47.47 wave=3 slot=R30 ammo=7 kills=17 head=true melee=false hp=68
+Time 48.38 wave=3 slot=R30 ammo=4 kills=18 head=true melee=false hp=68
+Combat seconds=48.38 kills=18 heads=15 health=68 rounds=43 accuracy=79% peak actors=8
+PASS victory and summary after 3 waves
+VERIFY_COMPLETE failures=0 elapsed=4.50s
+
+=== flow-144 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS title without live battle
+PASS navigation and sensitivity
+PASS keyboard launches combat
+PASS accumulated mouse motion preserves yaw and pitch
+PASS mapped W movement
+PASS mapped automatic mouse fire
+PASS pause
+PASS pause freezes time, reload and AI
+PASS resume completes reload
+PASS wheel swap
+PASS loss summary
+PASS clean restart
+PASS return to menu
+Mouse test (326.8, 851.5) (0.04, 0.04) window (64, 64) state playing cursor (326.8, 851.4999) shots 0
+PASS click to play never shoots
+PASS focus loss pauses and releases the pointer
+PASS resume after focus loss
+FLOW_CHECK complete failures=0
+
+=== cadence-144 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Engine=4.8-stable (official) features=editor device= resolution=(64, 64)
+PASS ready
+PASS Enter from title
+PASS movement
+PASS pause freezes simulation
+PASS continue
+Combat seconds=33.60 kills=18 heads=14 health=100 rounds=46 accuracy=83% peak actors=6
+PASS victory and summary after 3 waves
+PASS restart from victory
+PASS return to title
+VERIFY_COMPLETE failures=0 elapsed=4.79s
+
+=== win-aspect ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+SHOT title size=(960, 540) status=0
+PASS title without live battle
+PASS navigation and sensitivity
+SHOT settings size=(960, 540) status=0
+PASS keyboard launches combat
+SHOT start size=(960, 540) status=0
+PASS mapped W movement
+PASS mapped automatic mouse fire
+PASS pause
+PASS pause freezes time, reload and AI
+SHOT paused size=(960, 540) status=0
+PASS resume completes reload
+PASS wheel swap
+SHOT battle size=(960, 540) status=0
+PASS loss summary
+SHOT lost size=(960, 540) status=0
+PASS clean restart
+PASS return to menu
+Mouse test (326.8, 501.5) (0.6, 0.6) window (960, 540) state playing cursor (326.8, 501.5) shots 0
+PASS click to play never shoots
+PASS focus loss pauses and releases the pointer
+PASS resume after focus loss
+FLOW_CHECK complete failures=0
+
+=== arms ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+rifle png=0 faces=433930.0 draws=99.0
+rifle_ads png=0 faces=396004.0 draws=80.0
+reload png=0 faces=433762.0 draws=98.0
+pistol png=0 faces=431830.0 draws=98.0
+pistol_ads png=0 faces=398092.0 draws=83.0
+
+=== graphics ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+SHOT title size=(1600, 900) status=0
+PASS title without live battle
+PASS navigation and sensitivity
+SHOT settings size=(1600, 900) status=0
+PASS keyboard launches combat
+SHOT start size=(1600, 900) status=0
+PASS accumulated mouse motion preserves yaw and pitch
+PASS mapped W movement
+PASS mapped automatic mouse fire
+PASS pause
+PASS pause freezes time, reload and AI
+SHOT paused size=(1600, 900) status=0
+PASS resume completes reload
+PASS wheel swap
+SHOT battle size=(1600, 900) status=0
+PASS loss summary
+SHOT lost size=(1600, 900) status=0
+PASS clean restart
+PASS return to menu
+Mouse test (326.8, 501.5) (1.0, 1.0) window (1600, 900) state playing cursor (326.8, 501.5) shots 0
+PASS click to play never shoots
+PASS focus loss pauses and releases the pointer
+PASS resume after focus loss
+FLOW_CHECK complete failures=0
+
+=== campaign ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Engine=4.8-stable (official) features=editor device= resolution=(64, 64)
+PASS ready
+PASS Enter from title
+PASS movement
+PASS pause freezes simulation
+PASS continue
+Combat seconds=37.35 kills=18 heads=14 health=100 rounds=48 accuracy=79% peak actors=7
+PASS victory and summary after 3 waves
+PASS restart from victory
+PASS return to title
+Nodes after return initial=317 maximum=317
+PASS 31 restarts without retained scene nodes
+VERIFY_COMPLETE failures=0 elapsed=4.81s
+
+=== win-compat ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL - Compatibility
+
+Engine=4.8-stable (official) features=Windows export resolution=(1280, 800)
+PASS ready
+PASS Enter from title
+PASS movement
+PASS pause freezes simulation
+PASS continue
+Combat seconds=37.27 kills=18 heads=14 health=100 rounds=47 accuracy=81% peak actors=6
+PASS victory and summary after 3 waves
+PASS restart from victory
+PASS return to title
+VERIFY_COMPLETE failures=0 elapsed=5.78s
+
+=== win-vulkan ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+PASS ready
+PASS frame menu (1600, 900)
+PASS Enter from title
+PASS frame opening (1600, 900)
+PASS movement
+PASS pause freezes simulation
+PASS continue
+PASS frame burst (1600, 900)
+PASS frame aim (1600, 900)
+PASS frame hit (1600, 900)
+PASS frame clear (1600, 900)
+PASS frame reloading (1600, 900)
+PASS frame handgun (1600, 900)
+Combat seconds=37.35 kills=18 heads=14 health=100 rounds=46 accuracy=83% peak actors=6
+PASS victory and summary after 3 waves
+PASS frame outcome (1600, 900)
+PASS restart from victory
+PASS return to title
+Nodes after return initial=317 maximum=317
+PASS 31 restarts without retained scene nodes
+VERIFY_COMPLETE failures=0 elapsed=11.72s
+
+=== unpacked ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+PASS ready
+PASS Enter from title
+PASS movement
+PASS pause freezes simulation
+PASS continue
+Combat seconds=33.85 kills=18 heads=15 health=100 rounds=45 accuracy=80% peak actors=6
+Observed render loop frames=3914 elapsed=32.62s mean=120.0 fps p50=8.30 ms p95=9.33 ms
+PASS victory and summary after 3 waves
+PASS restart from victory
+PASS return to title
+VERIFY_COMPLETE failures=0 elapsed=36.53s
+
+=== menu-normal ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+
+=== menu-safe ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL - Compatibility
+
+
+=== playthrough-movie ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+Movie Maker mode enabled, recording movie in 1440×810 @ 60 FPS...
+Engine=4.8-stable (official) features=editor resolution=(1440, 810)
+PASS ready
+PASS Enter from title
+PASS movement
+Time 7.90 wave=1 slot=R30 ammo=30 kills=0 head=false melee=true hp=100
+Time 8.47 wave=1 slot=R30 ammo=28 kills=1 head=false melee=false hp=100
+Time 9.38 wave=1 slot=R30 ammo=25 kills=2 head=true melee=false hp=100
+Time 10.97 wave=1 slot=R30 ammo=22 kills=3 head=true melee=false hp=100
+Time 11.80 wave=1 slot=R30 ammo=19 kills=4 head=true melee=false hp=100
+Time 21.23 wave=2 slot=K14 ammo=13 kills=5 head=true melee=false hp=100
+Time 24.65 wave=2 slot=K14 ammo=12 kills=6 head=true melee=false hp=100
+Time 26.23 wave=2 slot=K14 ammo=11 kills=7 head=true melee=false hp=100
+Time 27.57 wave=2 slot=K14 ammo=10 kills=8 head=true melee=false hp=100
+Time 28.48 wave=2 slot=K14 ammo=9 kills=9 head=true melee=false hp=100
+Time 29.23 wave=2 slot=K14 ammo=8 kills=10 head=true melee=false hp=100
+Time 39.47 wave=3 slot=R30 ammo=28 kills=11 head=true melee=false hp=84
+Time 40.72 wave=3 slot=R30 ammo=26 kills=12 head=true melee=false hp=68
+Time 42.63 wave=3 slot=R30 ammo=21 kills=13 head=false melee=false hp=68
+Time 44.05 wave=3 slot=R30 ammo=18 kills=14 head=true melee=false hp=68
+Time 45.63 wave=3 slot=R30 ammo=15 kills=15 head=true melee=false hp=68
+Time 46.63 wave=3 slot=R30 ammo=10 kills=16 head=false melee=false hp=68
+Time 47.47 wave=3 slot=R30 ammo=7 kills=17 head=true melee=false hp=68
+Time 48.38 wave=3 slot=R30 ammo=4 kills=18 head=true melee=false hp=68
+Combat seconds=48.38 kills=18 heads=15 health=68 rounds=43 accuracy=79% peak actors=8
+PASS victory and summary after 3 waves
+VERIFY_COMPLETE failures=0 elapsed=61.05s
+--------------------------------------------------------------------------------
+3285 frames at 60 FPS (movie length: 00:00:54:45), recorded in 00:01:02 (87% of real-time speed).
+CPU render time: 1.21 seconds (average: 0.37 ms/frame)
+GPU render time: 7.05 seconds (average: 2.15 ms/frame)
+Encoding time: 28.52 seconds (average: 8.68 ms/frame)
+--------------------------------------------------------------------------------
+

@@ -1,0 +1,4 @@
+# Optional only. Generated assets already live in game/.
+fonttools==4.61.1
+numpy==2.5.3
+scipy==1.18.1

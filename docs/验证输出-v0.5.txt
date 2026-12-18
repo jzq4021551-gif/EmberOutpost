@@ -1,0 +1,197 @@
+余烬防线 v0.5.0　　 2026-12-18
+一、工程回归与图形测试
+Running import
+Running battle_check
+BATTLE_CHECK complete failures=0
+Running flow_check
+FLOW_CHECK complete failures=0
+Running audio_check
+AUDIO_CHECK complete failures=0
+Running horde_check
+HORDE_CHECK complete failures=0
+Running field_check
+FIELD_CHECK failures=0
+Running survival_check
+SURVIVAL_CHECK complete failures=0
+Running profile_check
+PROFILE_CHECK complete failures=0
+Running loadout_check
+LOADOUT_CHECK complete failures=0
+Running shelter_check
+SHELTER_CHECK complete failures=0
+Running evacuation
+VERIFY_COMPLETE failures=0 elapsed=3.20s
+Running lab_check
+LAB_CHECK complete failures=0
+Running mutant_check
+MUTANT_CHECK complete failures=0
+Running mod_check
+MOD_CHECK complete failures=0
+Running lab_run
+VERIFY_COMPLETE failures=0 elapsed=1.64s
+Running navigation_check
+NAVIGATION_CHECK total=270 max_seconds=24.8 failures=0
+Running campaign
+VERIFY_COMPLETE failures=0 elapsed=6.37s
+Running flow-30
+FLOW_CHECK complete failures=0
+Running cadence-30
+VERIFY_COMPLETE failures=0 elapsed=3.11s
+Running survival-30
+VERIFY_COMPLETE failures=0 elapsed=1.72s
+Running lab-30
+VERIFY_COMPLETE failures=0 elapsed=1.76s
+Running flow-144
+FLOW_CHECK complete failures=0
+Running cadence-144
+VERIFY_COMPLETE failures=0 elapsed=3.31s
+Running survival-144
+VERIFY_COMPLETE failures=0 elapsed=3.62s
+Running lab-144
+VERIFY_COMPLETE failures=0 elapsed=1.85s
+Running arms
+pistol_ads png=0 faces=398092.0 draws=83.0
+Running graphics
+FLOW_CHECK complete failures=0
+Running graphics-survival
+VERIFY_COMPLETE failures=0 elapsed=7.02s
+Running graphics-night
+SURVIVAL_CHECK complete failures=0
+Running graphics-shelter
+SHELTER_CHECK complete failures=0
+Running graphics-lab
+VERIFY_COMPLETE failures=0 elapsed=6.78s
+
+二、支线与存档补测
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS laboratory requires three distinct crates AND the boss
+PASS five contracts and 0/50/90 bonus cases
+PASS eighteen laboratory resets, nodes 325 to 325
+MISSION_CHECK complete failures=0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS empty stash and nine upgrades
+PASS no invalid purchases, debt or free skills
+PASS displayed costs are independent copies
+PASS first three-cache win yields one point
+PASS first cache funds storage, no double spend
+PASS first skill needs no facility
+PASS failure only banks recovered cargo, no ammo or issued supplies
+PASS capped kills and multiple thresholds preserve remainder
+PASS memory profiles isolated
+PASS prerequisites and exact costs for all eighteen purchases
+PASS all nine branches persist and stop at rank two
+PASS first save includes a recovery copy
+PASS atomic replacement commits upgrade
+PASS truncated file recovers preceding good checkpoint
+PASS recovered file repaired on disk
+PASS negative resource count rejected
+PASS fractional resource count rejected
+PASS impossible dependency rejected
+PASS inconsistent skill balance rejected
+PASS missing main recovered from backup
+PASS recovery preserves previous facility and spent skill
+PASS 0.3 profile keeps resources and receives default attachments
+PASS migrated gun saves independently
+PASS cycle back to standard and reload
+PASS invalid attachment rejected and restored from previous snapshot
+PASS concurrent newer version protected
+PASS unsupported version never replaced by old backup
+PASS unrecoverable files preserved
+PASS write failure visible, progress available in this session
+PASS stale window preserves both files after another window spent a point
+PASS newer on-disk skill remains intact
+PASS mid-session corruption preserves loaded progress and valid backup
+PASS no pending files
+PASS removed temporary test files
+PROFILE_CHECK complete failures=0
+
+三、Windows 导出及两种渲染模式
+Running Windows build in win-compat
+Engine=4.8-stable (official) features=Windows export resolution=(1280, 800)
+VERIFY_COMPLETE failures=0 elapsed=5.47s
+Running Windows build in win-vulkan
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+VERIFY_COMPLETE failures=0 elapsed=19.49s
+Running Windows build in win-survival-compat
+Engine=4.8-stable (official) features=Windows export resolution=(1280, 800)
+VERIFY_COMPLETE failures=0 elapsed=4.44s
+Running Windows build in win-survival
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+VERIFY_COMPLETE failures=0 elapsed=6.27s
+Running Windows build in win-lab-compat
+Engine=4.8-stable (official) features=Windows export resolution=(1280, 800)
+VERIFY_COMPLETE failures=0 elapsed=3.38s
+Running Windows build in win-lab
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+VERIFY_COMPLETE failures=0 elapsed=4.14s
+SHA-256 DFA7239A2DEB5E3F6617E06E4257FB4313506B3238ACDF5FF9F4D2AFE7D449F0
+
+四、Windows 压缩包解压后实时运行
+Package verified, 9 matching files.
+Running Windows build in unpacked
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+PASS ready
+PASS select defense from title
+PASS movement
+PASS pause freezes simulation
+PASS continue
+Combat seconds=37.68 kills=18 heads=14 health=100 rounds=48 accuracy=79% peak actors=6
+Observed render loop frames=4376 elapsed=36.47s mean=120.0 fps p50=8.35 ms p95=9.43 ms
+PASS victory and summary after 3 waves
+PASS restart from victory
+PASS return to title
+VERIFY_COMPLETE failures=0 elapsed=40.51s
+
+Running Windows build in unpacked-survival
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+PASS ready
+PASS Enter starts an expedition
+PASS search case 0 at 2.23s
+PASS cargo and ammunition transferred
+PASS search case 1 at 5.00s
+PASS search case 5 at 8.42s
+PASS rescue beacon unlocked
+PASS backpack pauses a loaded run
+PASS close backpack and resume
+PASS radio call accepted inside perimeter
+Expedition seconds=23.20 searched=3 load=12 waves=1 kills=6 heads=6 health=100 rounds=18 accuracy=67% peak actors=6
+Observed render loop frames=2764 elapsed=23.03s mean=120.0 fps p50=8.34 ms p95=9.27 ms
+PASS fought infected and survived a surge
+PASS extraction completed
+PASS all carried supplies recovered on the results screen
+PASS first win credited once in the shelter
+PASS stash and skill point match extraction
+PASS upgrade storage using recovered metal
+PASS learn survival training with the first point
+PASS second expedition with 110 HP and 14 load
+PASS abandoning a new run does not grant rewards
+VERIFY_COMPLETE failures=0 elapsed=26.32s
+
+Running Windows build in unpacked-lab
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan - Forward+
+
+Engine=4.8-stable (official) features=Windows export resolution=(1600, 900)
+PASS ready
+PASS laboratory from title
+PASS laboratory case 0
+PASS laboratory case 1
+PASS second case releases titan
+PASS titan killed by gunfire
+PASS laboratory case 5
+PASS boss and search objectives allow evacuation
+Lab loop frames=2644 elapsed=22.03s mean=120.0 fps p50=8.28 ms p95=9.38 ms
+Lab time=22.50 kills=8 heads=8 hp=100 shots=30 waves=1 xp=214
+PASS lab bonus deposited on extraction
+PASS lab retry resets boss
+PASS street restored on title
+VERIFY_COMPLETE failures=0 elapsed=24.25s
+

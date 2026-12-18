@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/weapon_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "凛冬手枪"
+short_name = "K14"
+automatic = false
+capacity = 14
+stock = 56
+damage = 39
+head_multiplier = 2.7
+seconds_per_shot = 0.205
+reload_seconds = 1.18
+recoil_degrees = 1.15
+base_spread = 0.095
+bloom = 0.46
+sight_fov = 55.0
+alert_radius = 24.0

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://combat/weapon_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "赤隼步枪"
+short_name = "R30"
+automatic = true
+capacity = 30
+stock = 120
+damage = 28
+head_multiplier = 2.6
+seconds_per_shot = 0.095
+reload_seconds = 1.68
+recoil_degrees = 0.68
+base_spread = 0.135
+bloom = 0.61
+sight_fov = 46.0
+alert_radius = 39.0
